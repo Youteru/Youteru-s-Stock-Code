@@ -1,7 +1,5 @@
 import typing
 
-import atcoder._bit
-
 def _ceil_pow2(n: int) -> int:
     x = 0
     while (1 << x) < n:
